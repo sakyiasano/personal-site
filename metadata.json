@@ -1,0 +1,10 @@
+{
+  "name": "Sakyi System",
+  "description": "A deeply personal discipline, spiritual, and financial control system for Sakyi.",
+  "requestFramePermissions": [
+    "notifications"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

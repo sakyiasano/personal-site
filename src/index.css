@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@300;400;500&family=Crimson+Pro:ital,wght@1,300..600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "IBM+Plex+Mono", monospace;
+  --font-serif: "Crimson Pro", serif;
+
+  --color-brand-bg: #050505;
+  --color-brand-surface: #0a0a0a;
+  --color-brand-border: #1a1a1a;
+  --color-brand-accent: #f27d26; 
+  --color-brand-text: #d1d1d1;
+  --color-brand-muted: #666666;
+  --color-brand-dim: #444444;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    selection-background-color: var(--color-brand-accent);
+    selection-color: white;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Custom transitions and glass effects */
+.glass-panel {
+  background: var(--color-brand-surface);
+  border: 1px solid var(--color-brand-border);
+  border-radius: 0.125rem; /* rounded-sm */
+}
+
+.serious-button {
+  padding: 0.75rem 1.5rem;
+  font-weight: 700;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 0.625rem; /* 10px */
+}
+
+.serious-button-primary {
+  background-color: white;
+  color: black;
+}
+
+.serious-button-primary:hover {
+  opacity: 0.9;
+}
+
+.serious-button-secondary {
+  background-color: var(--color-brand-surface);
+  border: 1px solid var(--color-brand-border);
+  color: var(--color-brand-text);
+}
+
+.serious-button-secondary:hover {
+  background-color: var(--color-brand-border);
+}
+
+.label-caps {
+  @apply text-[10px] uppercase tracking-[0.4em] font-medium text-brand-muted;
+}
+
+.font-serif-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+}

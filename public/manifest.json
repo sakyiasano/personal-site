@@ -1,0 +1,17 @@
+{
+  "name": "Sakyi System",
+  "short_name": "SakyiSystem",
+  "description": "Personal Operating System for Sakyi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3670/3670163.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
